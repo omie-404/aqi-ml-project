@@ -1,0 +1,4 @@
+,Paper RMSE,Our RMSE,Difference
+FF-NN,31.86,34.3,2.44
+CF-NN,28.03,29.65,1.62
+LR-NN,26.8,30.07,3.27
