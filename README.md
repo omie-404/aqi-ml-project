@@ -8,10 +8,10 @@ neural network model: a new approach", Environmental Monitoring and Assessment,
 ## Team
 | Name | Role |
 |------|------|
-| (Person 1) | Data collection, cleaning, AQI calculation, exploration |
-| (Person 2) | FF-NN from scratch, training and tuning |
-| (Person 3) | CF-NN and LR-NN |
-| (Person 4) | Metrics, seasonal analysis, comparison, MOC, repo setup |
+| Omm Swaroop | Data collection, cleaning, AQI calculation, exploration |
+| Sahasra| FF-NN from scratch, training and tuning |
+| Hemashre | CF-NN and LR-NN |
+| jhanvi | Metrics, seasonal analysis, comparison, MOC, repo setup |
 
 ## Goal
 Predict daily AQI for Okhla Phase II, Delhi using three neural networks built
